@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Menu</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- MENU HEADER -->
+
+<section class="menu-header">
+
+    <h1>🍽️ Discover Restaurants Near You</h1>
+
+    <p>
+        Order from top-rated restaurants and get food delivered fast.
+    </p>
+
+</section>
+
+<!-- CATEGORY SECTION -->
+
+<section class="menu-categories">
+
+    <a href="menu.html">All</a>
+
+    <a href="menu.html?category=pizza">🍕 Pizza</a>
+
+    <a href="menu.html?category=burger">🍔 Burger</a>
+
+    <a href="menu.html?category=biryani">🍛 Biryani</a>
+
+    <a href="menu.html?category=dosa">🥞 Dosa</a>
+
+</section>
+
+<!-- PIZZA -->
+
+<div class="restaurant-grid" id="pizzaSection">
+
+    <div class="restaurant-card">
+        <img src="images/restaurant1.jpg">
+        <div class="restaurant-content">
+            <h2>Pizza Hub</h2>
+            <p>🍕 Cheese Pizza</p>
+            <p>📍 Pune Camp</p>
+            <p>🚴 1.2 KM Away</p>
+            <p>⭐ 4.5 Rating</p>
+            <a href="restaurant.html?id=pizza">View Details</a>
+        </div>
+    </div>
+
+</div>
+
+<!-- BURGER -->
+
+<div class="restaurant-grid" id="burgerSection">
+
+    <div class="restaurant-card">
+        <img src="images/restaurant2.jpg">
+        <div class="restaurant-content">
+            <h2>Burger Point</h2>
+            <p>🍔 Chicken Burger</p>
+            <p>📍 Pune Station</p>
+            <p>🚴 2 KM Away</p>
+            <p>⭐ 4.7 Rating</p>
+            <a href="restaurant.html?id=burger">View Details</a>
+        </div>
+    </div>
+
+</div>
+
+<!-- BIRYANI -->
+
+<div class="restaurant-grid" id="biryaniSection">
+
+    <div class="restaurant-card">
+        <img src="images/restaurant3.jpg">
+        <div class="restaurant-content">
+            <h2>Biryani King</h2>
+            <p>🍛 Chicken Biryani</p>
+            <p>📍 Kothrud</p>
+            <p>🚴 2.5 KM Away</p>
+            <p>⭐ 4.3 Rating</p>
+            <a href="restaurant.html?id=biryani">View Details</a>
+        </div>
+    </div>
+
+</div>
+
+<!-- DOSA -->
+
+<div class="restaurant-grid" id="dosaSection">
+
+    <div class="restaurant-card">
+        <img src="images/restaurant4.jpg">
+        <div class="restaurant-content">
+            <h2>Dosa Palace</h2>
+            <p>🥞 Masala Dosa</p>
+            <p>📍 FC Road</p>
+            <p>🚴 3.1 KM Away</p>
+            <p>⭐ 4.2 Rating</p>
+            <a href="restaurant.html?id=dosa">View Details</a>
+        </div>
+    </div>
+
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const category = params.get("category");
+
+const sections = [
+document.getElementById("pizzaSection"),
+document.getElementById("burgerSection"),
+document.getElementById("biryaniSection"),
+document.getElementById("dosaSection")
+];
+
+if(category){
+
+sections.forEach(section=>{
+section.style.display="none";
+});
+
+if(category==="pizza")
+document.getElementById("pizzaSection").style.display="grid";
+
+if(category==="burger")
+document.getElementById("burgerSection").style.display="grid";
+
+if(category==="biryani")
+document.getElementById("biryaniSection").style.display="grid";
+
+if(category==="dosa")
+document.getElementById("dosaSection").style.display="grid";
+
+}
+</script>
+
+</body>
+</html>

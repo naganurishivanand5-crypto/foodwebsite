@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant Details</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Restaurant Banner -->
+
+<div class="restaurant-banner">
+
+    <img
+    id="restaurantImage"
+    src="images/restaurant1.jpg"
+    alt="Restaurant">
+
+</div>
+
+<!-- Restaurant Info -->
+
+<div class="restaurant-info">
+
+    <h1 id="restaurantName">
+        Pizza Hub
+    </h1>
+
+    <div class="restaurant-stats">
+
+        <span id="restaurantRating">
+            ⭐ 4.8
+        </span>
+
+        <span id="restaurantDistance">
+            🚴 1.2 KM
+        </span>
+
+        <span id="restaurantTime">
+            ⏱ 20 mins
+        </span>
+
+    </div>
+
+    <p id="restaurantLocation">
+        📍 Pune Camp
+    </p>
+
+</div>
+
+<!-- Menu Section -->
+
+<section class="menu-section">
+
+    <h2>Popular Dishes</h2>
+
+    <div class="food-grid">
+
+        <div class="food-card">
+
+            <img src="images/pizza.jpg">
+
+            <h3>Cheese Pizza</h3>
+
+            <p>₹299</p>
+
+            <button onclick="addToCart('Cheese Pizza')">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <div class="food-card">
+
+            <img src="images/pizza.jpg">
+
+            <h3>Paneer Pizza</h3>
+
+            <p>₹349</p>
+
+            <button onclick="addToCart('Paneer Pizza')">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <div class="food-card">
+
+            <img src="images/pizza.jpg">
+
+            <h3>Farmhouse Pizza</h3>
+
+            <p>₹399</p>
+
+            <button onclick="addToCart('Farmhouse Pizza')">
+                Add To Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Nearby Restaurants -->
+
+<section class="nearby-restaurants">
+
+    <h2>Nearby Restaurants</h2>
+
+    <div class="nearby-grid">
+
+        <a href="restaurant.html?id=pizza">
+
+            <div class="nearby-card">
+
+                <img src="images/restaurant1.jpg">
+
+                <h3>Pizza Hub</h3>
+
+                <p>📍 Pune Camp</p>
+
+                <p>🚴 1.2 KM Away</p>
+
+            </div>
+
+        </a>
+
+        <a href="restaurant.html?id=burger">
+
+            <div class="nearby-card">
+
+                <img src="images/restaurant2.jpg">
+
+                <h3>Burger Point</h3>
+
+                <p>📍 Pune Station</p>
+
+                <p>🚴 2 KM Away</p>
+
+            </div>
+
+        </a>
+
+        <a href="restaurant.html?id=biryani">
+
+            <div class="nearby-card">
+
+                <img src="images/restaurant3.jpg">
+
+                <h3>Biryani King</h3>
+
+                <p>📍 Kothrud</p>
+
+                <p>🚴 2.5 KM Away</p>
+
+            </div>
+
+        </a>
+
+        <a href="restaurant.html?id=dosa">
+
+            <div class="nearby-card">
+
+                <img src="images/restaurant4.jpg">
+
+                <h3>Dosa Palace</h3>
+
+                <p>📍 FC Road</p>
+
+                <p>🚴 3.1 KM Away</p>
+
+            </div>
+
+        </a>
+
+    </div>
+
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

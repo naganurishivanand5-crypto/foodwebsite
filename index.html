@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Delivery</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+
+        <img src="images/logo.png">
+
+        <div>
+            <h1>FoodExpress</h1>
+            <p>Delivering Happiness</p>
+        </div>
+
+    </div>
+
+    <div class="search-box">
+
+        <input
+        type="text"
+        placeholder="Search Restaurants, Foods">
+
+    </div>
+
+    <div class="nav-buttons">
+
+        <a href="login.html">Login</a>
+
+        <a href="register.html">Register</a>
+
+        <a href="cart.html" class="cart-btn">
+            🛒
+            <span id="cart-count">0</span>
+        </a>
+
+    </div>
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-overlay">
+
+        <div class="hero-left">
+
+            <h1>
+                Hungry?
+                <br>
+                Discover the Best Food Near You
+            </h1>
+
+            <p>
+                Order from your favorite restaurants and get
+                food delivered to your doorstep in minutes.
+            </p>
+
+            <div class="location-card">
+
+                <button class="detect-btn"
+                onclick="getLocation()">
+                    📍 Detect Location
+                </button>
+
+                <input
+                type="text"
+                id="location"
+                placeholder="Enter delivery location">
+
+                <button class="search-food-btn">
+                    Find Food
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+            <img src="images/hero-food.png" alt="Food">
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="food-categories">
+    <h2>Popular Categories</h2>
+    <div class="category-grid">
+        <a href="menu.html?category=pizza">
+            <div class="category-card">
+                <img src="images/pizza.jpg">
+                <h3>Pizza</h3>
+            </div>
+        </a>
+        
+        <a href="menu.html?category=burger">
+            <div class="category-card">
+                <img src="images/burger.jpg">
+                <h3>Burger</h3>
+            </div>
+        </a>  
+        
+        <a href="menu.html?category=biryani">
+            <div class="category-card">
+                <img src="images/biryani.jpg">
+                <h3>Biryani</h3>
+            </div>
+        </a>
+        
+        <a href="menu.html?category=dosa">
+            <div class="category-card">
+                <img src="images/dosa.jpg">
+                <h3>Dosa</h3>
+            </div>
+        </a>
+        
+        <a href="menu.html?category=chinese">
+            <div class="category-card">
+                <img src="images/chinese.jpg">
+                <h3>Chinese</h3>
+            </div>
+        </a>
+        <a href="menu.html?category=dessert">
+            <div class="category-card">
+                <img src="images/dessert.jpg">
+                <h3>Desserts</h3>
+            </div>
+        </a>
+    </div>
+
+</section>
+
+</body>
+</html>
